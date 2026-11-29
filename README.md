@@ -7,8 +7,12 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/juan-sebastian-torres-pantoja/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <a href="https://juanseto.pages.dev/" target="_blank" rel="noopener noreferrer">
+    <img src="https://custom-icon-badges.demolab.com/badge/Portfolio-7C3AED.svg?style=for-the-badge&logo=globe&logoColor=white" alt="Portfolio" />
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/juan-sebastian-torres-pantoja/" target="_blank" rel="noopener noreferrer">
+    <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2.svg?style=for-the-badge&logo=linkedin-in&logoColor=white" alt="LinkedIn" />
   </a>
 </p>
 
